@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml" x-tvg-url="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml"
 #EXTINF:-1 tvg-id="CCTV2.cn" tvg-country="CN" tvg-name="cctv2财经" tvg-logo="https://i.imgur.com/ILamhwU.png" group-title="央视",cctv2财经 (720p)
 https://stream1.freetv.fun/7fa89698e64b3762fcb46624da75b006a7e301b661ce68744890e5596ee2396a.ctv
-#EXTINF:-1 tvg-id="CCTV3.cn" tvg-country="CN" tvg-name="cctv3综艺" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="央视",cctv3综艺 (720p)
+#EXTINF:-1 tvg-id="CCTV3.cn" tvg-country="CN" tvg-name="CCTV3" tvg-logo="https://i.imgur.com/iFlkIuw.png" group-title="央视",cctv3综艺 (720p)
 https://stream1.freetv.fun/0ca2018517bf93dc2b12838c61379d0d3b9b3252b7d5e7e521cfb98263bb728b.ctv
 #EXTINF:-1 tvg-id="CCTV4America.cn" tvg-country="CN" tvg-name="CCTV4中文国际美洲" tvg-logo="https://i.imgur.com/gBbLyqh.png" group-title="央视",cctv4中文国际 (720p)
 https://stream1.freetv.fun/8a07250a04529fe52772a7995691f04a3153bf67960964ad6a63dd6cc7878659.ctv
@@ -9,7 +9,7 @@ https://stream1.freetv.fun/8a07250a04529fe52772a7995691f04a3153bf67960964ad6a63d
 https://stream1.freetv.fun/3f6e79cd5be5e0d908f9ff62967e7b7dd8d2466d75ae3691404613eb3000bb85.ctv
 #EXTINF:-1 tvg-id="CCTV10.cn" tvg-country="CN" tvg-name="cctv10科教" tvg-logo="https://i.imgur.com/sSSO7UD.png" group-title="央视",cctv10科教 (720p)
 https://stream1.freetv.fun/bf73804bc7d98d282afc19e8c073242d71a777dbdc3fae530a87047b26f3808a.ctv
-#EXTINF:-1 tvg-id="CCTV15.cn" tvg-country="CN" tvg-name="cctv15音乐" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="央视",cctv15音乐 (720p)
+#EXTINF:-1 tvg-id="CCTV15.cn" tvg-country="CN" tvg-name="CCTV15" tvg-logo="https://i.imgur.com/CCV0eRG.png" group-title="央视",cctv15音乐 (720p)
 https://stream1.freetv.fun/4ff2aa344b71cc6bb0ec541e9c3f4b51f71dfa9c283f7c1a73d6de05dd7b8db9.ctv
 #EXTINF:-1 tvg-id="CCTV16.cn" tvg-country="CN" tvg-name="CCTV16" tvg-logo="https://i.imgur.com/ZzV6JQp.png" group-title="央视",CCTV 16 4K HEVC (2160p)
 http://gslbserv.itv.cmvideo.cn/5000000008000023254/1.m3u8?channel-id=bestzb&Contentid=5000000008000023254&livemode=1&stbId=3
@@ -67,6 +67,8 @@ http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 http://107.150.60.122/live/cetv3.m3u8
 #EXTINF:-1 tvg-id="CETV-4" tvg-country="CN" tvg-name="CETV-4" tvg-logo="https://i.imgur.com/a1N6wB7.png" group-title="央视",CETV-4
 https://zby.130519.xyz/PLTV/11/224/3221226153/index.m3u8
+#EXTINF:-1 tvg-id="ICS.cn" tvg-country="CN" tvg-name="上海外语" tvg-logo="https://i.imgur.com/iHGKPCO.png" group-title="央视",上海外语
+http://t.061899.xyz/tl/tl.php?id=shics
 #EXTINF:-1 tvg-id="SihaiFishingChannel.cn" tvg-country="CN" tvg-name="四海钓鱼" tvg-logo="https://i.imgur.com/BCJes2k.png" group-title="央视",四海钓鱼
 http://t.061899.xyz/tl/tl.php?id=shdy
 #EXTINF:-1 tvg-id="DragonTV.cn" tvg-country="CN" tvg-name="东方卫视" tvg-logo="https://i.imgur.com/WqM6xnF.png" group-title="卫视",东方卫视 (720p)
@@ -81,6 +83,10 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8
 https://stream1.freetv.fun/62fc00b17e85a0f05bc7442ba4c507d0d9ed83d0e4c628543a0c8cc0f3c0e79e.ctv
 #EXTINF:-1 tvg-id="海峡卫视" tvg-country="CN" tvg-name="福建海峡卫视" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="卫视",福建海峡卫视
 https://cdn16.123.rr.kg/163189/hxws
+#EXTINF:-1 tvg-id="ChongqingSatelliteTV.cn" tvg-country="CN" tvg-name="重庆卫视" tvg-logo="https://i.imgur.com/t05JHEc.png" group-title="卫视",重庆卫视 (720p)
+https://stream1.freetv.fun/2af0c7392453c9de383e05a4ae3af9a959fb2ed1172733a27f7b5286bd6be067.ctv
+#EXTINF:-1 tvg-id="ShaanxiSatelitalTV.cn" tvg-country="CN" tvg-name="陕西卫视" tvg-logo="https://epg.pw/media/images/channel/2022/05/31/large/20220531150903888489_91.jpg" group-title="卫视",陕西卫视 (720p)
+https://stream1.freetv.fun/eb1d7157459fe4c37bbfad23252b85ab628f4e3d14d81aea7b4a014d2658ae41.ctv
 #EXTINF:-1 tvg-id="iQIYI.cn" tvg-country="CN" tvg-name="爱奇艺" tvg-logo="https://i.imgur.com/LA3gBcn.png" group-title="港澳台",爱奇艺
 http://php.jdshipin.com/smt.php?id=Qiyi
 #EXTINF:-1 tvg-id="CETV1.cn" tvg-country="CN" tvg-name="CETV1" tvg-logo="https://i.imgur.com/6sOHLq8.png" group-title="地方",[BD]cetv1
@@ -251,6 +257,8 @@ https://t.freetv.fun/live/hu-bei-jiao-yu.m3u8
 https://t.freetv.fun/live/hu-bei-sheng-huo.m3u8
 #EXTINF:-1 tvg-id="湖北经视" tvg-country="CN" tvg-name="湖北经视" tvg-logo="https://www.tvchinese.net/uploads/tv/hbjs.jpg" group-title="地方",湖北经视
 https://stream1.freetv.fun/hu-bei-jing-shi-2.ctv
+#EXTINF:-1 tvg-id="湖北综合" tvg-country="CN" tvg-name="湖北综合" tvg-logo="https://www.tvchinese.net/uploads/tv/hbzh.jpg" group-title="地方",湖北综合
+https://stream1.freetv.fun/hu-bei-zong-he-4.ctv
 #EXTINF:-1 tvg-id="湖南公共" tvg-country="CN" tvg-name="湖南公共" tvg-logo="https://www.tvchinese.net/uploads/tv/hngg.jpg" group-title="地方",湖南公共
 https://stream1.freetv.fun/hu-nan-gong-gong-5.ctv
 #EXTINF:-1 tvg-id="HunanEntertainmentChannel.cn" tvg-country="CN" tvg-name="湖南娱乐" tvg-logo="https://www.tvchinese.net/uploads/tv/hnyl.jpg" group-title="地方",湖南娱乐 (720p)
@@ -297,8 +305,6 @@ https://stream1.freetv.fun/3c2473fa6a0b1cfb37b354e3262d69e720a9706148ca3b1312315
 https://stream1.freetv.fun/2024dc9d8ccfdb5fb2225f051ad63efdc9584be1740a701f0c43a256f0cf4039.m3u8
 #EXTINF:-1 tvg-id="济南新闻综合" tvg-country="CN" tvg-name="济南新闻综合" tvg-logo="https://www.tvchinese.net/uploads/tv/jnxwzh.jpg" group-title="新闻",济南新闻综合
 https://stream1.freetv.fun/ji-nan-zong-he-2.m3u8
-#EXTINF:-1 tvg-id="HubeiGeneralChannel.cn" tvg-country="CN" tvg-name="湖北综合" tvg-logo="https://www.tvchinese.net/uploads/tv/hbzh.jpg" group-title="新闻",湖北综合 (720p)
-https://stream1.freetv.fun/a55cf145b70db7097c49ce1c256bb26c272ddba09ed129200475f44b3826e81d.m3u8
 #EXTINF:-1 tvg-id="FuzhouNewsComprehensiveChannel.cn" tvg-country="CN" tvg-name="福州新闻综合" tvg-logo="https://i.imgur.com/QvBxGw3.png" group-title="新闻",福州新闻综合
 http://8.138.7.223/tv/fjtv1.php?id=fz1
 #EXTINF:-1 tvg-id="FujianNewsChannel.cn" tvg-country="CN" tvg-name="福建新闻" tvg-logo="https://i.imgur.com/uoYJQiC.png" group-title="新闻",福建新闻
