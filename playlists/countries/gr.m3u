@@ -9,6 +9,8 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
 #EXTINF:-1 tvg-id="NaftemporikiTV.gr@HD" tvg-country="GR" tvg-name="Naftemporiki TV" tvg-logo="https://i.imgur.com/9OFdMud.png" group-title="News",Naftemporiki TV (1080p)
 https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
+#EXTINF:-1 tvg-id="PronewsTV.gr@SD" tvg-country="GR" tvg-name="Pronews TV" tvg-logo="https://i.ibb.co/zGQpM3Y/download-7.png" group-title="News",Pronews TV (720p)
+https://pro.free.hr:3887/live/pronewslive.m3u8
 #EXTINF:-1 tvg-id="StarKentrikisElladas.gr@SD" tvg-country="GR" tvg-name="Star Kentrikis Elladas" tvg-logo="https://i.imgur.com/ZBt6beo.png" group-title="News",Star Kentrikis Elladas (1080p)
 https://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
 #EXTINF:-1 tvg-id="TRT.gr@SD" tvg-country="GR" tvg-name="TRT" tvg-logo="https://i.imgur.com/g0jPOcC.png" group-title="News",TRT (Greece) (720p)
@@ -23,6 +25,8 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.mpd
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports3/default/index.mpd
 #EXTINF:-1 tvg-id="Action24.gr@SD" tvg-country="GR" tvg-name="Action 24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png" group-title="Movies",Action 24 (1080p)
 http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="AlfaDramas.gr@SD" tvg-country="GR" tvg-name="Alfa Dramas" tvg-logo="https://i.imgur.com/wnVEvRM.png" group-title="Movies",Alfa Dramas (720p)
+https://av.hellasnet.tv/rst/alf/index.m3u8
 #EXTINF:-1 tvg-id="ANT1.gr@SD" tvg-country="GR" tvg-name="ANT1" tvg-logo="https://i.imgur.com/ItxKvVS.png" group-title="Entertainment" http-user-agent="Chrome" http-referrer="http://watch.antennaplus.gr",ANT1 (1080p)
 #EXTVLCOPT:http-user-agent=Chrome
 #EXTVLCOPT:http-referrer=http://watch.antennaplus.gr
@@ -47,6 +51,10 @@ https://rtmp.streams.ovh:8081/mtv/index.m3u8
 http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 #EXTINF:-1 tvg-id="PanikTV.gr@SD" tvg-country="GR" tvg-name="Panik TV" tvg-logo="https://i.imgur.com/13C3CPr.png" group-title="Music",Panik TV (1080p)
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
+#EXTINF:-1 tvg-id="RealMusicTV.gr@SD" tvg-country="GR" tvg-name="Real Music TV" tvg-logo="https://i.ibb.co/0t1KZR0/331060270-1228498987772287-4242923007504860527-n.jpg" group-title="Music",Real Music TV (720p)
+https://webtv.topwebhost.gr:3302/stream/play.m3u8
+#EXTINF:-1 tvg-id="HellenicParliamentTV.gr@SD" tvg-country="GR" tvg-name="Hellenic Parliament TV" tvg-logo="https://i.imgur.com/o2cvqv3.png" group-title="Legislative",Hellenic Parliament TV (1080p)
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" tvg-country="GR" tvg-name="4E" tvg-logo="https://i.imgur.com/Na0UCV7.png" group-title="Religious",4E (1080p)
 http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HighTV.gr@SD" tvg-country="GR" tvg-name="High TV" tvg-logo="https://i.imgur.com/8gHuwt7.png" group-title="Shop",High TV (720p)
@@ -71,6 +79,8 @@ https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
 https://eu1.streams.gr:8081/centertv/index.m3u8
 #EXTINF:-1 tvg-id="Channel8.gr@HD" tvg-country="GR" tvg-name="Channel 8" tvg-logo="https://www.channel8.gr/img/channel8.png" group-title="General",Channel 8 (Greece) (1080p)
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
+#EXTINF:-1 tvg-id="Choice.gr@SD" tvg-country="GR" tvg-name="Choice" tvg-logo="https://i.imgur.com/m7gb941.png" group-title="General",Choice (1080p)
+https://eu1.streams.gr:8081/choicetv/index.m3u8
 #EXTINF:-1 tvg-id="CretaTV.gr" tvg-country="GR" tvg-name="Creta" tvg-logo="https://i.imgur.com/x0qK8IE.png" group-title="General",Creta
 http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8
 #EXTINF:-1 tvg-id="DELTATV.gr@SD" tvg-country="GR" tvg-name="DELTA TV" tvg-logo="https://i.ibb.co/Nt79gnx/319386123-3050873715211949-6691293256713061450-n-1024x752.png" group-title="General",DELTA TV (720p)
@@ -115,6 +125,8 @@ https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="lychnostv.gr" tvg-country="GR" tvg-name="Lychnos" group-title="General",Lychnos
 https://thor.mental-media.gr:19360/imp/imp.m3u8
+#EXTINF:-1 tvg-id="400000301" tvg-country="GR" tvg-name="Mad TV" tvg-logo="https://i.imgur.com/W3sGgWd.png" group-title="General",MADtv
+https://live-manifest.production-public.tubi.io/live/d78316c4-6126-4ade-bdba-c4186d5408d1/playlist.m3u8
 #EXTINF:-1 tvg-id="MakTV.gr" tvg-country="GR" tvg-name="MAK TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" group-title="General",MAK TV
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 #EXTINF:-1 tvg-id="MesogeiosTV.gr@SD" tvg-country="GR" tvg-name="Mesogeios TV" tvg-logo="https://i.imgur.com/KX5olay.png" group-title="General" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0" http-referrer="https://p1.dos.pm/",Mesogeios TV (720p)
@@ -143,3 +155,5 @@ https://cdn.onestreaming.com/thrakinettv/thrakinettv/playlist.m3u8
 https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 #EXTINF:-1 tvg-id="TV100.gr@SD" tvg-country="GR" tvg-name="TV 100" tvg-logo="https://i.imgur.com/OBH2DfE.png" group-title="General",TV 100 (Greece) (720p)
 https://gwebstream.net/hls/master.m3u8
+#EXTINF:-1 tvg-id="TVRodopi.gr@SD" tvg-country="GR" tvg-name="TV Rodopi" tvg-logo="https://i.imgur.com/1u9a6G7.png" group-title="General",TV Rodopi (1080p)
+https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:24:09Z",
+  "updated": "2026-12-04T09:52:52Z",
   "pipeline": [
     "ingest",
     "inspect",
@@ -12,75 +12,75 @@
     "gate"
   ],
   "live": {
-    "playlists": 60,
-    "source": 23007,
-    "kept": 8768,
+    "playlists": 65,
+    "source": 32241,
+    "kept": 11901,
     "countries": 176,
     "categories": 29,
     "probe": {
-      "ok": 6339,
-      "dead": 1995,
-      "unknown": 2602
+      "ok": 8607,
+      "dead": 3686,
+      "unknown": 3472
     },
     "quality": {
-      "channels": 8768,
-      "https": 6748,
-      "logos": 8647,
-      "tvg_id": 8619,
-      "hd": 6018
+      "channels": 11901,
+      "https": 9888,
+      "logos": 11782,
+      "tvg_id": 11752,
+      "hd": 6081
     },
     "inspect": {
-      "channels": 23007,
-      "junk_names": 616,
+      "channels": 32241,
+      "junk_names": 651,
       "vod_groups": 123,
-      "low_quality": 2117,
-      "no_logo": 2695,
-      "no_tvg_id": 5885,
-      "http": 9043,
-      "country_as_group": 1764
+      "low_quality": 2105,
+      "no_logo": 2736,
+      "no_tvg_id": 5893,
+      "http": 9045,
+      "country_as_group": 10397
     },
     "enhance": {
-      "input": 23007,
-      "kept": 22914,
-      "matched": 15311,
+      "input": 32241,
+      "kept": 32148,
+      "matched": 19592,
       "nsfw_closed": 93,
-      "logos_upgraded": 2457,
-      "tvg_filled": 1489,
-      "country_filled": 13921,
-      "groups_from_meta": 4533
+      "logos_upgraded": 2478,
+      "tvg_filled": 1496,
+      "country_filled": 18203,
+      "groups_from_meta": 8445
     },
     "fix": {
-      "input": 22914,
-      "kept": 10936,
+      "input": 32148,
+      "kept": 15765,
       "dropped_unplayable": 0,
-      "dropped_junk": 612,
+      "dropped_junk": 647,
       "dropped_adult_or_vod": 73,
-      "dropped_low_quality": 1995,
-      "merged": 8819,
-      "merged_alias": 288,
-      "merged_url": 191,
-      "names_cleaned": 8130,
-      "dropped_dead": 1995
+      "dropped_low_quality": 1983,
+      "merged": 13101,
+      "merged_alias": 280,
+      "merged_url": 299,
+      "names_cleaned": 8184,
+      "dropped_dead": 3686
     },
     "result": {
-      "channels": 8768,
+      "channels": 11901,
       "junk_names": 0,
       "vod_groups": 0,
       "low_quality": 0,
-      "no_logo": 121,
+      "no_logo": 119,
       "no_tvg_id": 149,
-      "http": 2020,
+      "http": 2013,
       "country_as_group": 0
     }
   },
   "aggregators": {
     "source": 4470,
-    "kept": 2703,
+    "kept": 2706,
     "lists": 9,
     "probe": {
-      "ok": 739,
-      "dead": 188,
-      "unknown": 636,
+      "ok": 745,
+      "dead": 185,
+      "unknown": 633,
       "skipped": 1328
     },
     "inspect": {
@@ -90,17 +90,17 @@
       "low_quality": 0,
       "no_logo": 277,
       "no_tvg_id": 1490,
-      "http": 2870,
+      "http": 2872,
       "country_as_group": 0
     },
     "enhance": {
       "input": 4470,
       "kept": 4470,
-      "matched": 959,
+      "matched": 958,
       "nsfw_closed": 0,
       "logos_upgraded": 277,
       "tvg_filled": 305,
-      "country_filled": 959,
+      "country_filled": 958,
       "groups_from_meta": 29
     },
     "fix": {
@@ -114,23 +114,23 @@
       "merged_alias": 22,
       "merged_url": 21,
       "names_cleaned": 7,
-      "dropped_dead": 188
+      "dropped_dead": 185
     },
     "result": {
-      "channels": 2703,
+      "channels": 2706,
       "junk_names": 0,
       "vod_groups": 0,
       "low_quality": 0,
       "no_logo": 0,
       "no_tvg_id": 0,
-      "http": 1661,
+      "http": 1664,
       "country_as_group": 0
     },
     "quality": {
-      "channels": 2703,
+      "channels": 2706,
       "https": 1042,
-      "logos": 2703,
-      "tvg_id": 2703,
+      "logos": 2706,
+      "tvg_id": 2706,
       "hd": 22
     }
   },
@@ -140,9 +140,9 @@
     "errors": [],
     "countries": 176,
     "categories": 29,
-    "channels": 19094,
-    "logo_ratio": 0.9878,
-    "tvg_ratio": 0.9849,
-    "summary": "ok: 176 countries, 29 categories, 19094 entries, logos 98.8%, tvg-id 98.5%"
+    "channels": 22406,
+    "logo_ratio": 0.9898,
+    "tvg_ratio": 0.9871,
+    "summary": "ok: 176 countries, 29 categories, 22406 entries, logos 99.0%, tvg-id 98.7%"
   }
 }
