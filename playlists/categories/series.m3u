@@ -1,8 +1,6 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz"
 #EXTINF:-1 tvg-id="3CatPlatsbruts.es@SD" tvg-country="ES" tvg-name="3Cat Plats bruts" tvg-logo="https://i.imgur.com/49ZENis.png" group-title="Series",3Cat Plats bruts (1080p)
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
-#EXTINF:-1 tvg-id="4everDrama.ua@SD" tvg-country="UA" tvg-name="4ever Drama" tvg-logo="https://i.imgur.com/CD3vZU6.png" group-title="Series",4ever Drama (1080p)
-http://stream.mcquack.net/260/index.m3u8
 #EXTINF:-1 tvg-id="5minuttishiny.ru@SD" tvg-country="RU" tvg-name="5 minut tishiny" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg" group-title="Series",5 minut tishiny (1080p)
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1 tvg-id="13T.cl@SD" tvg-country="CL" tvg-name="13T" tvg-logo="https://i.imgur.com/csBNi2L.png" group-title="Series",13T (720p)
@@ -42,7 +40,7 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AWTV.br@HD" tvg-country="BR" tvg-name="AWTV" tvg-logo="https://i.imgur.com/2tdMyef.png" group-title="Series" http-referrer="https://awtv.com.br",AWTV (1080p)
 #EXTVLCOPT:http-referrer=https://awtv.com.br
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="AXNBlack.pl" tvg-country="PL" tvg-name="AXN Black (Poland) (576i)" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="Series",AXN Black (Poland) (576i)
+#EXTINF:-1 tvg-id="AXNBlack.pl@SD" tvg-country="PL" tvg-name="AXN Black" tvg-logo="https://i.imgur.com/Nqvx6nz.png" group-title="Series",AXN Black (Poland) (576i)
 http://92.114.85.87:8014/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="AzCorazon.mx@SD" tvg-country="MX" tvg-name="Az Corazon" tvg-logo="https://i.imgur.com/KIpSdQC.png" group-title="Series",Az Corazon (720p)
 http://200.115.120.1:8000/play/ca020/index.m3u8
@@ -53,7 +51,7 @@ https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 #EXTINF:-1 tvg-id="BBCDrama.uk@US" tvg-country="UK" tvg-name="BBC Drama" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="Series",BBC Drama US (1080p)
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-61ddcdc03c12aa1e5d320aaf" tvg-country="US" tvg-name="Caught in Providence" tvg-logo="https://i.imgur.com/rbhvVL3.png" group-title="Series",Caught in Providence
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-61ddcdc03c12aa1e5d320aaf/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-61ddcdc03c12aa1e5d320aaf/?X-Plex-Token=odmuaVDWqoJnyFjsgsi6
 #EXTINF:-1 tvg-id="CelebrityNameGame.us@SD" tvg-country="US" tvg-name="Celebrity Name Game" tvg-logo="https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png" group-title="Series",Celebrity Name Game (1080p)
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
 #EXTINF:-1 tvg-id="Choppertown.us@SD" tvg-country="US" tvg-name="Choppertown" tvg-logo="https://i.imgur.com/U6cu5Ms.png" group-title="Series",Choppertown (720p)
@@ -103,7 +101,7 @@ https://3cfa9d89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 #EXTINF:-1 tvg-id="HomesUnderHammer.us@UK" tvg-country="US" tvg-name="Homes Under Hammer" tvg-logo="https://i.imgur.com/P5Haaln.png" group-title="Series",Homes Under Hammer (720p)
 https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66f6b6baac1a1890ef197a4b" tvg-country="US" tvg-name="Hunter" tvg-logo="https://i.imgur.com/ztksnJB.png" group-title="Series",Hunter
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66f6b6baac1a1890ef197a4b/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-66f6b6baac1a1890ef197a4b/?X-Plex-Token=odmuaVDWqoJnyFjsgsi6
 #EXTINF:-1 tvg-id="ImpossibleQuizShow.us@SD" tvg-country="US" tvg-name="Impossible Quiz Show" tvg-logo="https://i.imgur.com/9EWffqx.png" group-title="Series",Impossible Quiz Show (1080p)
 https://bbc-impossible-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="InsideCrime.us@UK" tvg-country="US" tvg-name="Inside Crime" tvg-logo="https://i.imgur.com/wvQYWsj.png" group-title="Series",Inside Crime (1080p)
@@ -179,6 +177,10 @@ https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneBlacklist.fr@HD" tvg-country="FR" tvg-name="Sony One Blacklist" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="Series",Sony One Blacklist (1080p)
 https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-id="643054b1fc3be59477853717-692235265cbe620c1f9b6bc7" tvg-country="FR" tvg-name="Sony One | Series Thriller" tvg-logo="https://i.imgur.com/RVS8LDj.png" group-title="Series",Sony One | Series Thriller
+https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-692235265cbe620c1f9b6bc7/?X-Plex-Token=odmuaVDWqoJnyFjsgsi6
+#EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-6922294e5cbe620c1f9b6bbb" tvg-country="FR" tvg-name="Sony One | Séries Comédie" tvg-logo="https://i.ibb.co/ns4Md77B/FR-FAST-Plex-Comedy-TV-logo-dark.png" group-title="Series",Sony One | Séries Comédie
+https://epg.provider.plex.tv/library/parts/6430aa45fc3be5947780904e-6922294e5cbe620c1f9b6bbb/?X-Plex-Token=odmuaVDWqoJnyFjsgsi6
 #EXTINF:-1 tvg-id="SuperTV.it@SD" tvg-country="IT" tvg-name="Super TV" tvg-logo="https://i.imgur.com/hxF3yhw.png" group-title="Series",Super TV (Italy) (720p)
 http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8
 #EXTINF:-1 tvg-id="Survivor.us@SD" tvg-country="US" tvg-name="Survivor" tvg-logo="https://i.imgur.com/Zz9SgY8.png" group-title="Series",Survivor (1080p)
@@ -233,6 +235,8 @@ http://92.114.85.87:8019/play/a00a/index.m3u8
 http://45.6.4.35/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="UnsolvedMysteries.us@US" tvg-country="US" tvg-name="Unsolved Mysteries" tvg-logo="https://i.imgur.com/De3khrX.png" group-title="Series",Unsolved Mysteries (720p)
 https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
+#EXTINF:-1 tvg-id="VSeries.se@SD" tvg-country="SE" tvg-name="V Series" tvg-logo="https://i.imgur.com/lAw6MgO.png" group-title="Series",V Series
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
 #EXTINF:-1 tvg-id="VelvetMentovskiyeSerialy.ru@HD" tvg-country="RU" tvg-name="Velvet. Mentovskiye Serialy" tvg-logo="https://interra-cdn-europe1.b-cdn.net/ment.png" group-title="Series",Velvet. Mentovskiye Serialy (1080p)
 https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
 #EXTINF:-1 tvg-id="VelvetSeriesHits.ru@HD" tvg-country="RU" tvg-name="Velvet. Series Hits" tvg-logo="https://antiabuse-container.b-cdn.net/serialyhity.png" group-title="Series",Velvet. Series Hits (1080p)
@@ -241,19 +245,15 @@ https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8
 https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8
 #EXTINF:-1 tvg-id="VelvetWorldSeries.ru@HD" tvg-country="RU" tvg-name="Velvet. World Series" tvg-logo="https://antiabuse-container.b-cdn.net/mirseriallogo.png" group-title="Series",Velvet. World Series (1080p)
 https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8
-#EXTINF:-1 tvg-id="ViasatEpicDrama.uk" tvg-country="UK" tvg-name="Viasat Epic Drama Poland" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Series",Viasat Epic Drama Poland (1080p)
+#EXTINF:-1 tvg-id="ViasatEpicDrama.uk@Poland" tvg-country="UK" tvg-name="Viasat Epic Drama" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg" group-title="Series",Viasat Epic Drama Poland (1080p)
 http://92.114.85.87:8001/play/a00x/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusSerial.ru@HD" tvg-country="RU" tvg-name="viju+ Serial" tvg-logo="https://i.imgur.com/8yXZET5.png" group-title="Series",viju+ Serial HD (1080p)
-http://stream.mcquack.net/311/index.m3u8
 #EXTINF:-1 tvg-id="VivaTelenovelas.il@SD" tvg-country="IL" tvg-name="Viva Telenovelas" tvg-logo="https://static.g-cdn.app/streams/viva-il.png" group-title="Series",Viva Telenovelas (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="WeTV.us@East" tvg-country="US" tvg-name="We TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png" group-title="Series",We TV (1080p)
 http://23.237.104.106:8080/USA_WE_TV/index.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-687ffd8e015fe7e375a1a0a6" tvg-country="CH" tvg-name="Wedotv Amor Piel Salvaje" tvg-logo="https://i.imgur.com/visoNqQ.png" group-title="Series",Wedotv Amor Piel Salvaje
-https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-687ffd8e015fe7e375a1a0a6/?X-Plex-Token=_J5xsc7yVZMx-3xguJ3j
+https://epg.provider.plex.tv/library/parts/6a1610bebdf296985fd95603-687ffd8e015fe7e375a1a0a6/?X-Plex-Token=odmuaVDWqoJnyFjsgsi6
 #EXTINF:-1 tvg-id="XPTVUS.es@SD" tvg-country="ES" tvg-name="XPTV US" tvg-logo="https://i.imgur.com/1m7kDmc.png" group-title="Series",XPTV US (720p)
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
-#EXTINF:-1 tvg-id="YamTichoni.il@SD" tvg-country="IL" tvg-name="Yam Tichoni" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/5/58/YamTichoniChannel.svg/1280px-YamTichoniChannel.svg.png" group-title="Series",Yam Tichoni (1080p)
-http://stream.mcquack.net/46/index.m3u8
 #EXTINF:-1 tvg-id="CA800004UD" tvg-country="US" tvg-name="Z Nation" tvg-logo="https://provider-static.plex.tv/epg/cms/production/63687b98-1b80-4b25-80b4-4de7fd243311/ZNation_Channel_Logo_White.png" group-title="Series",Z Nation
 https://jmp2.uk/stvp-CA800004UD
