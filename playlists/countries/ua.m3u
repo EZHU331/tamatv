@@ -133,8 +133,6 @@ https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="Dacha.ua@SD" tvg-country="UA" tvg-name="Dacha" tvg-logo="https://i.imgur.com/xq6p9BZ.png" group-title="General",Dacha (1080p)
 https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
-#EXTINF:-1 tvg-id="DIM.ua@SD" tvg-country="UA" tvg-name="DIM" tvg-logo="https://i.imgur.com/3cjaXIF.png" group-title="General",DIM
-https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 #EXTINF:-1 tvg-id="DniproTV.ua@SD" tvg-country="UA" tvg-name="Dnipro TV" tvg-logo="https://i.imgur.com/mbPTVh1.png" group-title="General",Dnipro TV (1080p)
 http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 #EXTINF:-1 tvg-id="ICTVSerialy.ua" tvg-country="UA" tvg-name="ICTV Serialy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7a/ICTV_Serialy_%282024%29.png" group-title="General",ICTV Serialy
@@ -155,7 +153,7 @@ http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 http://stream.mcquack.net/157/index.m3u8
 #EXTINF:-1 tvg-id="NTKTV.ua@SD" tvg-country="UA" tvg-name="NTK TV" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" group-title="General",NTK TV (1080p)
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 tvg-id="NTN.ua@SD" tvg-country="UA" tvg-name="NTN" tvg-logo="https://i.imgur.com/AmyCNJv.png" group-title="General",NTN (Ukraine) (1080i)
+#EXTINF:-1 tvg-id="NTN.ua" tvg-country="UA" tvg-name="NTN" tvg-logo="https://i.imgur.com/AmyCNJv.png" group-title="General",NTN
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="OnePlanet.ua@SD" tvg-country="UA" tvg-name="One Planet" tvg-logo="https://i.imgur.com/N7FBNjV.png" group-title="General",One Planet (1080p)
 http://dtv.vol.net.ua/OnePlanet/index.m3u8
@@ -231,6 +229,8 @@ https://vs2126.vcdn.biz/c27a63fda28be51f87a7d0046de1f4b8_megogo/live/hls/b/700_2
 https://hls.cdn.ua/tva.ua_live/livestream/chunklist_.m3u8
 #EXTINF:-1 tvg-id="Z.ua@SD" tvg-country="UA" tvg-name="Z" tvg-logo="https://i.imgur.com/E5aV5aa.png" group-title="General",Z (1080p)
 https://stream.ztv.zp.ua/hls/live.m3u8
+#EXTINF:-1 tvg-id="DIM.ua" tvg-country="UA" tvg-name="ДІМ" tvg-logo="https://i.imgur.com/3cjaXIF.png" group-title="General",ДІМ
+https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 #EXTINF:-1 tvg-id="PlusPlus.ua" tvg-country="UA" tvg-name="ПлюсПлюс" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/PLUSPLUSUA.svg/500px-PLUSPLUSUA.svg.png" group-title="General",ПлюсПлюс
 http://stream.mcquack.net/339/index.m3u8
 #EXTINF:-1 tvg-id="SuspilneKrym.ua" tvg-country="UA" tvg-name="Суспільне Крим" tvg-logo="https://i.imgur.com/m7znCes.png" group-title="General",Суспільне Крим
