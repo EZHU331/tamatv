@@ -123,8 +123,6 @@ http://194.50.51.34/playlist.m3u8
 #EXTINF:-1 tvg-id="BlackSeaTV.ua@SD" tvg-country="UA" tvg-name="Black Sea TV" tvg-logo="https://i.imgur.com/D8YJzHV.png" group-title="General" http-user-agent="curl/8.16.0",Black Sea TV
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
-#EXTINF:-1 tvg-id="Channel7Ukraine.ua@SD" tvg-country="UA" tvg-name="Channel 7 Ukraine" tvg-logo="https://i.imgur.com/9Ll0BIo.png" group-title="General",Channel 7 Ukraine (720p)
-http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel8.ua@SD" tvg-country="UA" tvg-name="Channel 8" tvg-logo="https://i.imgur.com/6Sr5vJD.png" group-title="General" http-user-agent="curl/8.16.0",Channel 8 (Ukraine)
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
@@ -170,52 +168,14 @@ https://cdn1.live-tv.cloud/rivne1/rivne1-abr/playlist.m3u8
 http://cdn10.live-tv.od.ua:8081/sferarv/sferarv-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Simon.ua@SD" tvg-country="UA" tvg-name="Simon" tvg-logo="https://i.imgur.com/FfYVCJC.png" group-title="General",Simon (720p)
 https://hls.simon.ua/live-HD/live/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneCherkasy.ua@SD" tvg-country="UA" tvg-name="Suspilne. Cherkasy" tvg-logo="https://i.imgur.com/VghLoDS.png" group-title="General",Suspilne. Cherkasy
-https://cdn15.live-tv.cloud/suspilne/suspcherkasi-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneChernihiv.ua@SD" tvg-country="UA" tvg-name="Suspilne. Chernihiv" tvg-logo="https://i.imgur.com/WBChVXj.png" group-title="General",Suspilne. Chernihiv
-https://cdn15.live-tv.cloud/suspilne/suspilnechernigiv-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneChernivtsi.ua@SD" tvg-country="UA" tvg-name="Suspilne. Chernivtsi" tvg-logo="https://i.imgur.com/mzYRGp2.png" group-title="General",Suspilne. Chernivtsi
-https://cdn15.live-tv.cloud/suspilne/suspilnechernivci-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneDnipro.ua@SD" tvg-country="UA" tvg-name="Suspilne. Dnipro" tvg-logo="https://i.imgur.com/nMHd9FK.png" group-title="General",Suspilne. Dnipro
-https://cdn15.live-tv.cloud/suspilne/suspdnipro-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneIvanoFrankivsk.ua@SD" tvg-country="UA" tvg-name="Suspilne. Ivano-Frankivsk" tvg-logo="https://i.imgur.com/ApKFK5p.png" group-title="General",Suspilne. Ivano-Frankivsk
-https://cdn15.live-tv.cloud/suspilne/suspfran-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneKharkiv.ua@SD" tvg-country="UA" tvg-name="Suspilne. Kharkiv" tvg-logo="https://i.imgur.com/D00PIKE.png" group-title="General",Suspilne. Kharkiv
-https://cdn15.live-tv.cloud/suspilne/suspharkiv-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneKhmelnytskyi.ua@SD" tvg-country="UA" tvg-name="Suspilne. Khmelnytskyi" tvg-logo="https://i.imgur.com/uoTcTbU.png" group-title="General",Suspilne. Khmelnytskyi
-https://cdn15.live-tv.cloud/suspilne/susphmel-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneKropyvnytskyi.ua@SD" tvg-country="UA" tvg-name="Suspilne. Kropyvnytskyi" tvg-logo="https://i.imgur.com/zzYJr87.png" group-title="General",Suspilne. Kropyvnytskyi
-https://cdn15.live-tv.cloud/suspilne/suspkrop-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneKyiv.ua@SD" tvg-country="UA" tvg-name="Suspilne. Kyiv" tvg-logo="https://i.imgur.com/MeR1dJw.png" group-title="General",Suspilne. Kyiv
-https://cdn15.live-tv.cloud/suspilne/suspkyiv/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneLutsk.ua@SD" tvg-country="UA" tvg-name="Suspilne. Lutsk" tvg-logo="https://i.imgur.com/QIin5nZ.png" group-title="General",Suspilne. Lutsk
-https://cdn15.live-tv.cloud/suspilne/suspluc-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneLviv.ua@SD" tvg-country="UA" tvg-name="Suspilne. Lviv" tvg-logo="https://i.imgur.com/1fBopUs.png" group-title="General",Suspilne. Lviv
-https://cdn15.live-tv.cloud/suspilne/susplviv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneMykolaiv.ua@SD" tvg-country="UA" tvg-name="Suspilne. Mykolaiv" tvg-logo="https://i.imgur.com/bdOmdT4.png" group-title="General",Suspilne. Mykolaiv
 https://cdn15.live-tv.cloud/suspilne/uam-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneOdesa.ua@SD" tvg-country="UA" tvg-name="Suspilne. Odesa" tvg-logo="https://i.imgur.com/giTdUK9.png" group-title="General",Suspilne. Odesa
 https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilnePoltava.ua@SD" tvg-country="UA" tvg-name="Suspilne. Poltava" tvg-logo="https://i.imgur.com/xT5TsKN.png" group-title="General",Suspilne. Poltava
-https://cdn15.live-tv.cloud/suspilne/susppoltava-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneRivne.ua@SD" tvg-country="UA" tvg-name="Suspilne. Rivne" tvg-logo="https://i.imgur.com/GlwZw2S.png" group-title="General",Suspilne. Rivne
-https://cdn15.live-tv.cloud/suspilne/susprivne-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneSumy.ua@SD" tvg-country="UA" tvg-name="Suspilne. Sumy" tvg-logo="https://i.imgur.com/U5GQiUz.png" group-title="General",Suspilne. Sumy
-https://cdn15.live-tv.cloud/suspilne/suspsumi-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneTernopil.ua@SD" tvg-country="UA" tvg-name="Suspilne. Ternopil" tvg-logo="https://i.imgur.com/rxXyCY7.png" group-title="General",Suspilne. Ternopil
-https://cdn15.live-tv.cloud/suspilne/suspternopil-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuspilneUzhhorod.ua@SD" tvg-country="UA" tvg-name="Suspilne. Uzhhorod" tvg-logo="https://i.imgur.com/5zYTBJ1.png" group-title="General",Suspilne. Uzhhorod
 https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneVinnytsia.ua@SD" tvg-country="UA" tvg-name="Suspilne. Vinnytsia" tvg-logo="https://i.imgur.com/g84PWbj.png" group-title="General",Suspilne. Vinnytsia (1080p)
-https://cdn15.live-tv.cloud/suspvin/1080i/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneZaporizhzhya.ua@SD" tvg-country="UA" tvg-name="Suspilne. Zaporizhzhya" tvg-logo="https://i.imgur.com/SZWteS9.png" group-title="General",Suspilne. Zaporizhzhya
-https://cdn15.live-tv.cloud/suspilne/suspzapor-abr/playlist.m3u8
-#EXTINF:-1 tvg-id="SuspilneZhytomyr.ua@SD" tvg-country="UA" tvg-name="Suspilne. Zhytomyr" tvg-logo="https://i.imgur.com/lCv1Xaq.png" group-title="General",Suspilne. Zhytomyr
-https://cdn15.live-tv.cloud/suspilne/suspzhito-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-country="UA" tvg-name="Telekanal RAI" tvg-logo="https://i.imgur.com/Ouv51WB.png" group-title="General",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
-#EXTINF:-1 tvg-id="Televsesvit.ua@SD" tvg-country="UA" tvg-name="Televsesvit" tvg-logo="https://i.imgur.com/ygexoKO.png" group-title="General",Televsesvit (1080p)
-https://televsesvit.cdn-04.cosmonova.net.ua/hls/televsesvit_ua_hi/index.m3u8
 #EXTINF:-1 tvg-id="TET.ua" tvg-country="UA" tvg-name="TET" tvg-logo="https://i.imgur.com/Wu6wtbe.png" group-title="General",TET
 http://stream.mcquack.net/338/index.m3u8
 #EXTINF:-1 tvg-id="TRKIldana.ua@SD" tvg-country="UA" tvg-name="TRK Ildana" tvg-logo="https://i.imgur.com/cN7VRYv.png" group-title="General" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",TRK Ildana (720p)
