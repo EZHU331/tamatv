@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
-#EXTINF:-1 tvg-id="HirTV.hu" tvg-country="HU" tvg-name="Hír TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="News",Hír TV
+#EXTINF:-1 tvg-id="HirTV.hu@SD" tvg-country="HU" tvg-name="Hir TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="News",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-id="M1.hu" tvg-country="HU" tvg-name="M1" tvg-logo="https://i.imgur.com/r4tgKZK.png" group-title="News",M1 Ⓖ
 http://141.94.193.53:80/M1_HD/index.m3u8
@@ -97,7 +97,7 @@ http://141.94.193.53:80/ATV_HD/index.m3u8
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="BalatonTV.hu" tvg-country="HU" tvg-name="Balaton TV" tvg-logo="https://balatontelevizio.hu/wp-content/uploads/2020/05/balaton_tv_logo.png" group-title="General",Balaton TV
 https://stream.iptvservice.eu/hls/balatontv.m3u8
-#EXTINF:-1 tvg-id="BartokRadio.hu" tvg-country="HU" tvg-name="Bartók Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/c/ce/MR3-BARTOK.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="General",Bartók Rádió
+#EXTINF:-1 tvg-id="BartokRadio.hu" tvg-country="HU" tvg-name="Bartók Rádió" tvg-logo="https://onlinestream.live/logos/1703.png" group-title="General",Bartók Rádió
 https://budapest-cache-1.antik.sk/live/bartok_radio/index.m3u8
 #EXTINF:-1 tvg-id="BerenteTV.hu@SD" tvg-country="HU" tvg-name="Berente TV" tvg-logo="https://i.imgur.com/3H3Ct9f.png" group-title="General",Berente TV (1080p)
 https://stream.streaming4u.hu/BerenteTV/index.m3u8
@@ -109,7 +109,7 @@ https://citytv.hu/playlist.m3u8
 http://141.94.193.53:80/Cool_HD/index.m3u8
 #EXTINF:-1 tvg-id="CsurgoTV.hu@SD" tvg-country="HU" tvg-name="Csurgo TV" tvg-logo="https://i.imgur.com/vVOEYuj.png" group-title="General",Csurgo TV (720p)
 https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="DankoRadio.hu" tvg-country="HU" tvg-name="Dankó Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/c/c4/Danko-radio-logo.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="General",Dankó Rádió
+#EXTINF:-1 tvg-id="DankoRadio.hu" tvg-country="HU" tvg-name="Dankó Rádió" tvg-logo="https://onlinestream.live/logos/1706.png" group-title="General",Dankó Rádió
 https://icast.connectmedia.hu/4747/mr7.aac
 #EXTINF:-1 tvg-id="DaruTV.hu@SD" tvg-country="HU" tvg-name="Daru TV" tvg-logo="https://i.imgur.com/0P7QHde.png" group-title="General",Daru TV (720p)
 https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
@@ -161,7 +161,7 @@ https://5cd03f21c7193.streamlock.net/kiskorostv/korostvlive/playlist.m3u8
 https://stream.streaming4u.hu/KomlosTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="KomaromiTelevizio.hu" tvg-country="HU" tvg-name="Komáromi Televízió" tvg-logo="https://i.imgur.com/DifVZkz.png" group-title="General",Komáromi Televízió
 https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="KossuthRadio.hu" tvg-country="HU" tvg-name="Kossuth Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/6/69/Mr1.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="General",Kossuth Rádió
+#EXTINF:-1 tvg-id="KossuthRadio.hu" tvg-country="HU" tvg-name="Kossuth Rádió" tvg-logo="https://onlinestream.live/logos/1701.png" group-title="General",Kossuth Rádió
 https://budapest-cache-1.antik.sk/live/kossuth_radio/index.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-name="Nat Geo" tvg-logo="https://www.tvmustra.hu/logok/csatikon/nghd.gif" group-title="General",Nat Geo
 http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
@@ -173,7 +173,7 @@ http://stream.nmih.hu:7980/live.m3u8
 https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-name="Parlamenti TAB közvetítés" group-title="General",Parlamenti TAB közvetítés
 https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="PetofiRadio.hu" tvg-country="HU" tvg-name="Petőfi Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/0/0c/MR2-Pet%C5%91fi.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="General",Petőfi Rádió
+#EXTINF:-1 tvg-id="PetofiRadio.hu" tvg-country="HU" tvg-name="Petőfi Rádió" tvg-logo="https://onlinestream.live/logos/1702.png" group-title="General",Petőfi Rádió
 https://budapest-cache-1.antik.sk/live/petofi_radio/index.m3u8
 #EXTINF:-1 tvg-id="PilisTV.hu@SD" tvg-country="HU" tvg-name="PilisTV" tvg-logo="https://i.imgur.com/5L01wRi.png" group-title="General",PilisTV (1080p)
 https://stream.streaming4u.hu/PilisTV/index.m3u8
