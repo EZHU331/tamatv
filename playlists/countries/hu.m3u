@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
-#EXTINF:-1 tvg-id="HirTV.hu@SD" tvg-country="HU" tvg-name="Hir TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="News",Hir TV
+#EXTINF:-1 tvg-id="HirTV.hu" tvg-country="HU" tvg-name="Hír TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="News",Hír TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-id="M1.hu" tvg-country="HU" tvg-name="M1" tvg-logo="https://i.imgur.com/r4tgKZK.png" group-title="News",M1 Ⓖ
 http://141.94.193.53:80/M1_HD/index.m3u8
@@ -71,8 +71,6 @@ http://141.94.193.53:80/TV_Paprika_HD/index.m3u8
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-id="TheFishingHuntingChannel.hu@SD" tvg-country="HU" tvg-name="The Fishing & Hunting Channel" tvg-logo="https://i.imgur.com/KcTTnUA.png" group-title="Outdoor",The Fishing & Hunting Channel
 http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
-#EXTINF:-1 tvg-id="OrszaggyulesOGYplenaris.hu@SD" tvg-country="HU" tvg-name="Orszaggyules: OGY plenaris" tvg-logo="https://i.imgur.com/hbblRpZ.png" group-title="Legislative",Orszaggyules: OGY plenaris (720p)
-http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="OrszaggyulesOGYTAB.hu@SD" tvg-country="HU" tvg-name="Orszaggyules: OGY TAB" tvg-logo="https://i.imgur.com/hbblRpZ.png" group-title="Legislative",Orszaggyules: OGY TAB (720p)
 http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ApostolTV.hu" tvg-country="HU" tvg-name="Apostol TV" tvg-logo="https://i.imgur.com/C43Cc9N.png" group-title="Religious",Apostol TV
@@ -171,8 +169,6 @@ http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="OzdiVarosiTV.hu@SD" tvg-country="HU" tvg-name="Ozdi Varosi TV" tvg-logo="https://i.imgur.com/t0Aq3UD.png" group-title="General",Ozdi Varosi TV (720p)
 http://stream.nmih.hu:7980/live.m3u8
-#EXTINF:-1 tvg-country="HU" tvg-name="Parlamenti közvetítés" group-title="General",Parlamenti közvetítés
-https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
 #EXTINF:-1 tvg-country="HU" tvg-name="Parlamenti TAB közvetítés" group-title="General",Parlamenti TAB közvetítés
 https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PetofiRadio.hu" tvg-country="HU" tvg-name="Petőfi Rádió" tvg-logo="https://onlinestream.live/logos/1702.png" group-title="General",Petőfi Rádió
