@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz"
-#EXTINF:-1 tvg-id="HirTV.hu" tvg-country="HU" tvg-name="Hír TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="News",Hír TV
+#EXTINF:-1 tvg-id="HirTV.hu@SD" tvg-country="HU" tvg-name="Hir TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="News",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-id="M1.hu" tvg-country="HU" tvg-name="M1" tvg-logo="https://i.imgur.com/r4tgKZK.png" group-title="News",M1 Ⓖ
 http://141.94.193.53:80/M1_HD/index.m3u8
@@ -135,6 +135,8 @@ https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
 https://stream.streaming4u.hu/GloboTV/index.m3u8
 #EXTINF:-1 tvg-id="GyongyosiTV.hu" tvg-country="HU" tvg-name="Gyöngyös TV" tvg-logo="https://i.imgur.com/RHgaPCk.png" group-title="General",Gyöngyös TV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE043.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HalomTV.hu" tvg-country="HU" tvg-name="Halom TV" tvg-logo="https://i.imgur.com/x8shi7l.png" group-title="General",Halom TV
+http://212.92.13.108:8080/live/livestream1.m3u8
 #EXTINF:-1 tvg-id="HegyvidekTV.hu@SD" tvg-country="HU" tvg-name="Hegyvidek TV" tvg-logo="https://i.imgur.com/t5bw1J1.png" group-title="General",Hegyvidek TV
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 #EXTINF:-1 tvg-id="HetiTV.hu@SD" tvg-country="HU" tvg-name="Heti TV" tvg-logo="https://i.imgur.com/9vPTuBf.png" group-title="General",Heti TV
