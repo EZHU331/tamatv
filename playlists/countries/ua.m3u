@@ -55,7 +55,7 @@ http://176.61.157.250/TV1000/index.m3u8
 http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8
 #EXTINF:-1 tvg-id="K1.ua" tvg-country="UA" tvg-name="K1" tvg-logo="https://i.imgur.com/uuRGpEn.png" group-title="Entertainment",K1
 http://stream.mcquack.net/270/index.m3u8
-#EXTINF:-1 tvg-id="K2.ua@SD" tvg-country="UA" tvg-name="K2" tvg-logo="https://i.imgur.com/NMhydr5.png" group-title="Entertainment",K2 (720p)
+#EXTINF:-1 tvg-id="K2.ua@SD" tvg-country="UA" tvg-name="K2" tvg-logo="https://i.imgur.com/NMhydr5.png" group-title="Entertainment",K2 (Ukraine) (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Sonce.ua@SD" tvg-country="UA" tvg-name="Sonce" tvg-logo="https://i.imgur.com/MrkQLTp.png" group-title="Entertainment" http-user-agent="curl/8.16.0",Sonce
 #EXTVLCOPT:http-user-agent=curl/8.16.0
@@ -174,8 +174,8 @@ https://cdn15.live-tv.cloud/suspilne/uaod-abr/playlist.m3u8
 https://cdn15.live-tv.cloud/suspilne/uazakar-abr/playlist.m3u8
 #EXTINF:-1 tvg-id="TelekanalRAI.ua" tvg-country="UA" tvg-name="Telekanal RAI" tvg-logo="https://i.imgur.com/Ouv51WB.png" group-title="General",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
-#EXTINF:-1 tvg-id="TET.ua" tvg-country="UA" tvg-name="TET" tvg-logo="https://i.imgur.com/Wu6wtbe.png" group-title="General",TET
-http://stream.mcquack.net/338/index.m3u8
+#EXTINF:-1 tvg-id="TET.ua@SD" tvg-country="UA" tvg-name="TET" tvg-logo="https://i.imgur.com/Wu6wtbe.png" group-title="General",TET (1080p)
+http://edge01.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8
 #EXTINF:-1 tvg-id="TRKIldana.ua@SD" tvg-country="UA" tvg-name="TRK Ildana" tvg-logo="https://i.imgur.com/cN7VRYv.png" group-title="General" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0",TRK Ildana (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
 https://pravdatytkyiv.cdn-01.cosmonova.net.ua/hls/pradva-tut-ildana_ua_hi/index.m3u8
