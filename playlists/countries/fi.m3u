@@ -21,8 +21,6 @@ https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
 https://vod.tv7.fi/tv7-fi/smil:tv7-fi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Eveo.fi@SD" tvg-country="FI" tvg-name="Eveo" tvg-logo="https://i.imgur.com/fFIq7tY.png" group-title="General",Eveo (720p)
 https://live-fi.tvkaista.net/eveo/live.m3u8?hd=true
-#EXTINF:-1 tvg-id="Frii.fi" tvg-country="FI" tvg-name="Frii" tvg-logo="https://i.imgur.com/h3BAOAC.png" group-title="General",Frii
-https://live-fi.tvkaista.net/frii/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="Kutonen.fi" tvg-country="FI" tvg-name="Kutonen" tvg-logo="https://i.imgur.com/OiB7Opu.png" group-title="General",Kutonen
 https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="MTV3.fi" tvg-country="FI" tvg-name="MTV3" tvg-logo="https://i.imgur.com/C5rQbBM.png" group-title="General",MTV3
@@ -40,8 +38,8 @@ https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="TV5.fi" tvg-country="FI" tvg-name="TV5 Finland" tvg-logo="https://i.imgur.com/7tzaznY.png" group-title="General",TV5 Finland
 https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="YleTeemaFem.fi@SD" tvg-country="FI" tvg-name="Yle Teema & Fem" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Yle_Teema_%26_Fem.svg/960px-Yle_Teema_%26_Fem.svg.png" group-title="General",Yle Teema & Fem (1080p)
-https://yletvworld.akamaized.net/hls/live/622547/yletvteemafemw/index.m3u8
-#EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-country="FI" tvg-name="Yle TV1" tvg-logo="https://i.imgur.com/6yXZwUL.png" group-title="General",Yle TV1 (1080p)
-https://yletvworld.akamaized.net/hls/live/622540/yletv1w/index.m3u8
-#EXTINF:-1 tvg-id="YleTV2.fi@SD" tvg-country="FI" tvg-name="Yle TV2" tvg-logo="https://i.imgur.com/4xkc6PL.png" group-title="General",Yle TV2 (1080p)
-https://yletvworld.akamaized.net/hls/live/622541/yletv2w/index.m3u8
+http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_teema_fem_hd/index.m3u8
+#EXTINF:-1 tvg-id="YleTV1.fi@SD" tvg-country="FI" tvg-name="Yle TV1" tvg-logo="https://i.imgur.com/6yXZwUL.png" group-title="General",Yle TV1 (720p)
+http://edge02.cdn.omxx.net/live/fi/fi/unit/yle_tv1_hd/index.m3u8
+#EXTINF:-1 tvg-id="YleTV2.fi@SD" tvg-country="FI" tvg-name="Yle TV2" tvg-logo="https://i.imgur.com/4xkc6PL.png" group-title="General",Yle TV2 (720p)
+http://edge01.cdn.omxx.net/live/fi/fi/unit/yle_tv2_hd/index.m3u8
