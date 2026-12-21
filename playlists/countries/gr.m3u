@@ -3,6 +3,8 @@
 https://server.gointernet.gr/live/livestream.m3u8
 #EXTINF:-1 tvg-id="CorfuChannel.gr@SD" tvg-country="GR" tvg-name="Corfu Channel" tvg-logo="https://i.imgur.com/EFL1Tjg.png" group-title="News",Corfu Channel (720p)
 https://itv.streams.ovh:1936/corfuchannel/corfuchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="ERTNews.gr@HD" tvg-country="GR" tvg-name="ERT News" tvg-logo="https://www.ert.gr/wp-content/uploads/2025/09/ert-news-white-bg-menu-optimized.svg" group-title="News",ERT News HD (1080p)
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 #EXTINF:-1 tvg-id="MegaNews.gr@HD" tvg-country="GR" tvg-name="Mega News" tvg-logo="https://i.imgur.com/Z3k7iA0.png" group-title="News",Mega News (720p)
 https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
 #EXTINF:-1 tvg-id="NaftemporikiTV.gr@HD" tvg-country="GR" tvg-name="Naftemporiki TV" tvg-logo="https://i.imgur.com/9OFdMud.png" group-title="News",Naftemporiki TV (1080p)
@@ -119,8 +121,6 @@ https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
 https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="lychnostv.gr" tvg-country="GR" tvg-name="Lychnos" group-title="General",Lychnos
 https://thor.mental-media.gr:19360/imp/imp.m3u8
-#EXTINF:-1 tvg-id="400000301" tvg-country="GR" tvg-name="Mad TV" tvg-logo="https://i.imgur.com/W3sGgWd.png" group-title="General",MADtv
-https://live-manifest.production-public.tubi.io/live/d78316c4-6126-4ade-bdba-c4186d5408d1/playlist.m3u8
 #EXTINF:-1 tvg-id="MakTV.gr" tvg-country="GR" tvg-name="MAK TV" tvg-logo="https://i.imgur.com/90iDHbQ.png" group-title="General",MAK TV
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 #EXTINF:-1 tvg-id="MesogeiosTV.gr@SD" tvg-country="GR" tvg-name="Mesogeios TV" tvg-logo="https://i.imgur.com/KX5olay.png" group-title="General" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0" http-referrer="https://p1.dos.pm/",Mesogeios TV (720p)
@@ -151,3 +151,5 @@ https://fr.crystalweb.net:1936/topchannel/topchannel/playlist.m3u8
 https://gwebstream.net/hls/master.m3u8
 #EXTINF:-1 tvg-id="TVRodopi.gr@SD" tvg-country="GR" tvg-name="TV Rodopi" tvg-logo="https://i.imgur.com/1u9a6G7.png" group-title="General",TV Rodopi (1080p)
 https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
+#EXTINF:-1 tvg-id="ZouglaTV.gr@SD" tvg-country="GR" tvg-name="Zougla TV" tvg-logo="https://i.imgur.com/AmW9d6H.jpg" group-title="General",Zougla TV (720p)
+https://zouglacam-mdc-secure.akamaized.net/zouglalive/backup/playlist.m3u8
