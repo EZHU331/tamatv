@@ -1,10 +1,12 @@
-#EXTM3U url-tvg="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml" x-tvg-url="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml"
+#EXTM3U url-tvg="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz" x-tvg-url="https://live.fanmingming.com/e.xml,https://epg.112114.xyz/pp.xml,https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz"
 #EXTINF:-1 tvg-id="AnhuiTV.cn@SD" tvg-country="CN" tvg-name="Anhui TV" tvg-logo="https://i.imgur.com/gDn101f.png" group-title="Other",Anhui TV (1080p)
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-name="Beijing_Traffic_Radio_TV" group-title="Other",Beijing_Traffic_Radio_TV
 http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="CCTV-8K_HD_" group-title="Other",CCTV-8K_HD_ (1080p)
 http://192.151.150.154/live/cctv8k.m3u8
+#EXTINF:-1 tvg-name="CCTV-9_(576i)" group-title="Other",CCTV-9_(576i)
+https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 tvg-id="CHCHomeTheater.cn@SD" tvg-country="CN" tvg-name="CHC Home Theater" tvg-logo="https://i.imgur.com/AwBldBE.png" group-title="Other",CHC Home Theater (1080p)
 http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 #EXTINF:-1 tvg-id="DocumentaryHumanitiesChannel.cn@SD" tvg-country="CN" tvg-name="Documentary Humanities Channel" tvg-logo="https://i.imgur.com/CEcNWsE.png" group-title="Other",Documentary Humanities Channel (1080p)
@@ -13,6 +15,8 @@ http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 http://epg.112114.xyz/douyu/4332
 #EXTINF:-1 tvg-name="douyu19" group-title="Other",douyu19
 http://epg.112114.xyz/douyu/747764
+#EXTINF:-1 tvg-name="douyu24" group-title="Other",douyu24
+http://epg.112114.xyz/douyu/36337
 #EXTINF:-1 tvg-id="DunhuangTV.cn@SD" tvg-country="CN" tvg-name="Dunhuang TV" tvg-logo="https://i.imgur.com/RpGKOQd.jpg" group-title="Other",Dunhuang TV (1080p)
 http://117.156.28.119/270000001111/1110000028/index.m3u8
 #EXTINF:-1 tvg-id="GoldenJade.hk@SD" tvg-country="HK" tvg-name="Golden Jade" tvg-logo="https://i.imgur.com/lPYxsUr.png" group-title="Other",Golden Jade (1080p)
@@ -39,8 +43,6 @@ https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/master.m3u8
 #EXTINF:-1 tvg-id="RTHKTV34.hk@SD" tvg-country="HK" tvg-name="RTHK TV 34" tvg-logo="https://i.imgur.com/Kq5A6Qn.png" group-title="Other",RTHK TV 34 (1080p)
 https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
-#EXTINF:-1 tvg-id="ShandongTV.cn@SD" tvg-country="CN" tvg-name="Shandong TV" tvg-logo="https://i.imgur.com/t3ICc4i.png" group-title="Other",Shandong TV (1080p)
-http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8
 #EXTINF:-1 tvg-id="ShandongTVLifeChannel.cn@SD" tvg-country="CN" tvg-name="Shandong TV Life Channel" tvg-logo="https://i.imgur.com/bWPiC14.png" group-title="Other",Shandong TV Life Channel (1080p)
 http://livealone302.iqilu.com/iqilu/shpd.m3u8
 #EXTINF:-1 tvg-id="ShandongTVQiluChannel.cn@SD" tvg-country="CN" tvg-name="Shandong TV Qilu Channel" tvg-logo="https://i.imgur.com/U9wNMmm.png" group-title="Other",Shandong TV Qilu Channel (1080p)
@@ -51,6 +53,8 @@ https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
 http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-id="SupremeMasterTV.tw@SD" tvg-country="TW" tvg-name="Supreme Master TV" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="Other",Supreme Master TV (720p)
 https://lbs-us1.suprememastertv.com/720p.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us@SD" tvg-country="US" tvg-name="The Filipino Channel Middle East" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" group-title="Other",The Filipino Channel Middle East (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-id="TianjinTV.cn@SD" tvg-country="CN" tvg-name="Tianjin TV" tvg-logo="https://i.imgur.com/Bg24eaH.png" group-title="Other",Tianjin TV (1080p)
 http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
 #EXTINF:-1 tvg-id="TTV.tw@SD" tvg-country="TW" tvg-name="TTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="Other",TTV (720p)
@@ -79,10 +83,6 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
 http://119.39.242.52:1935/live/zonghe/playlist.m3u8
 #EXTINF:-1 tvg-id="数码时代" tvg-name="数码时代" tvg-logo="https://live.fanmingming.com/tv/%E6%95%B0%E7%A0%81%E6%97%B6%E4%BB%A3.png" group-title="Other",数码时代
 http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
-#EXTINF:-1 tvg-id="欧美大片1" tvg-name="欧美大片1" tvg-logo="https://live.fanmingming.com/tv/%E6%AC%A7%E7%BE%8E%E5%A4%A7%E7%89%871.png" group-title="Other",欧美大片1
-http://epg.112114.xyz/douyu/20415
-#EXTINF:-1 tvg-id="欧美大片2" tvg-name="欧美大片2" tvg-logo="https://live.fanmingming.com/tv/%E6%AC%A7%E7%BE%8E%E5%A4%A7%E7%89%872.png" group-title="Other",欧美大片2
-http://epg.112114.xyz/douyu/2793084
 #EXTINF:-1 tvg-id="浙江教科影院" tvg-name="浙江教科影院" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%99%E6%B1%9F%E6%95%99%E7%A7%91%E5%BD%B1%E9%99%A2.png" group-title="Other",浙江教科影院
 http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 tvg-id="纯享4K" tvg-name="纯享4K" tvg-logo="https://live.fanmingming.com/tv/%E7%BA%AF%E4%BA%AB4K.png" group-title="Other",纯享4K (2160p)
