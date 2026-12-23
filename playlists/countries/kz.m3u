@@ -1,12 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="QazSport.kz" tvg-country="KZ" tvg-name="QazSport" tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="Sports",QazSport
 http://stream.mcquack.net/72/index.m3u8
-#EXTINF:-1 tvg-id="SportPlusQazaqstan.kz@SD" tvg-country="KZ" tvg-name="Sport+ Qazaqstan" tvg-logo="https://i.imgur.com/vIV7x6n.png" group-title="Sports",Sport+ Qazaqstan (1080p)
-https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="KinoBoevik.kz@SD" tvg-country="KZ" tvg-name="KinoBoevik" tvg-logo="https://kt.server-img.lfstrm.tv/images/channel_logos/logo_66b351f01f828dca40d006b3.png" group-title="Movies",KinoBoevik (1080p)
-https://fs.uplink.kz/kinoboevik/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Mirovoekino.kz@SD" tvg-country="KZ" tvg-name="Mirovoe kino" tvg-logo="https://tele2.server-img.lfstrm.tv/images/channel_logos/logo_65c24031d8bec399a7aa2226.png" group-title="Movies",Mirovoe kino (1080p)
-https://fs.uplink.kz/mirovoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="SilkWayCinema.kz@SD" tvg-country="KZ" tvg-name="Silk Way Cinema" tvg-logo="https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png" group-title="Movies",Silk Way Cinema (1080p)
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
 #EXTINF:-1 tvg-id="QonaevMedia.kz@SD" tvg-country="KZ" tvg-name="Qonaev Media" tvg-logo="https://i.imgur.com/JLlqgdp.png" group-title="Entertainment",Qonaev Media
@@ -22,6 +16,9 @@ https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 #EXTINF:-1 tvg-id="5Kanal.ua" tvg-country="KZ" tvg-name="5 Kanal" tvg-logo="https://i.imgur.com/SyXVJdM.png" group-title="General",5 Kanal
 http://stream.mcquack.net/291/index.m3u8
+#EXTINF:-1 tvg-id="31Kanal.kz@SD" tvg-country="KZ" tvg-name="31 Kanal" tvg-logo="https://31.kz/noimage.png" group-title="General" http-referrer="https://31.kz/",31 Kanal
+#EXTVLCOPT:http-referrer=https://31.kz/
+https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8
 #EXTINF:-1 tvg-id="JibekJoly.kz@HD" tvg-country="KZ" tvg-name="Jibek Joly" tvg-logo="https://i.imgur.com/SqyXtgK.png" group-title="General",Jibek Joly HD (1080p)
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 #EXTINF:-1 tvg-id="KTK.kz@HD" tvg-country="KZ" tvg-name="KTK" tvg-logo="https://i.imgur.com/BurrNTo.png" group-title="General",KTK HD (720p)
