@@ -57,6 +57,8 @@ https://webtv.topwebhost.gr:3302/stream/play.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
 #EXTINF:-1 tvg-id="4E.gr@SD" tvg-country="GR" tvg-name="4E" tvg-logo="https://i.imgur.com/Na0UCV7.png" group-title="Religious",4E (1080p)
 http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="HighTV.gr@SD" tvg-country="GR" tvg-name="High TV" tvg-logo="https://i.imgur.com/8gHuwt7.png" group-title="Shop",High TV (720p)
+http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8
 #EXTINF:-1 tvg-id="acheloostv.gr" tvg-country="GR" tvg-name="Acheloos" tvg-logo="https://i.imgur.com/5SVMxcu.png" group-title="General",Acheloos
 https://acheloostv.streamings.gr/live/stream/index.m3u8
 #EXTINF:-1 tvg-id="AeolosTV.gr@SD" tvg-country="GR" tvg-name="Aeolos TV" tvg-logo="https://i.imgur.com/4G9VvUg.png" group-title="General",Aeolos TV (1080p)
@@ -95,8 +97,6 @@ https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 https://rtmp.win:3929/live/epiruslive.m3u8
 #EXTINF:-1 tvg-id="EpsilonTV.gr@SD" tvg-country="GR" tvg-name="Epsilon TV" tvg-logo="https://i.imgur.com/ZiiPNf6.png" group-title="General",Epsilon TV (1080p)
 https://neon.streams.gr:8081/epsilontv/index.m3u8
-#EXTINF:-1 tvg-id="ERTCosmos.gr@SD" tvg-country="GR" tvg-name="ERT Cosmos" tvg-logo="https://www.ert.gr/wp-content/uploads/2026/05/ertcosmos-logo.svg" group-title="General",ERT Cosmos (1080p)
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 #EXTINF:-1 tvg-id="ERTSports4.gr" tvg-country="GR" tvg-name="ERT Sports 4" tvg-logo="https://i.imgur.com/gebWmAB.png" group-title="General",ERT Sports 4
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.mpd
 #EXTINF:-1 tvg-id="eurotv.gr" tvg-country="GR" tvg-name="Euro" tvg-logo="https://i.imgur.com/mHCk05E.png" group-title="General",Euro
@@ -119,8 +119,6 @@ https://eu1.streams.gr:8081/kostv/index.m3u8
 https://livetv.streams.ovh:8081/kriti/index.m3u8
 #EXTINF:-1 tvg-id="KritiTV.gr@SD" tvg-country="GR" tvg-name="Kriti TV" tvg-logo="https://i.imgur.com/X7jKwYl.png" group-title="General",Kriti TV (1080p)
 https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m3u8
-#EXTINF:-1 tvg-id="LepantoTV.gr@SD" tvg-country="GR" tvg-name="Lepanto TV" tvg-logo="https://static-media.streema.com/media/cache/52/5e/525e3ae49d881cb702f2d4156b3c14a3.jpg" group-title="General",Lepanto TV (1080p)
-https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="lychnostv.gr" tvg-country="GR" tvg-name="Lychnos" group-title="General",Lychnos
 https://thor.mental-media.gr:19360/imp/imp.m3u8
 #EXTINF:-1 tvg-id="400000301" tvg-country="GR" tvg-name="Mad TV" tvg-logo="https://i.imgur.com/W3sGgWd.png" group-title="General",MADtv
