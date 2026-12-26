@@ -30,10 +30,12 @@ https://hls.lulzy.eu/vbase_1080/index.m3u8
 https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8
 #EXTINF:-1 tvg-id="VantageDance.ee@HD" tvg-country="EE" tvg-name="Vantage Dance" tvg-logo="https://vantagetv.ee/vantage_dance.png" group-title="Music",Vantage Dance (720p)
 https://cdn-backup.lulzy.eu/vdance_stream/index.m3u8
-#EXTINF:-1 tvg-id="VantageMusic.ee@UK" tvg-country="EE" tvg-name="Vantage Music" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="Music",Vantage Music UK (1080p)
-https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-country="EE" tvg-name="Vantage Music" tvg-logo="https://vantagetv.ee/vantage_music.png" group-title="Music",Vantage Music (1080p)
+https://hls.lulzy.eu/vmusic_1080/index.m3u8
 #EXTINF:-1 tvg-id="VantageRock.ee@HD" tvg-country="EE" tvg-name="Vantage Rock" tvg-logo="https://vantagetv.ee/vantage_rock.png" group-title="Music",Vantage Rock (720p)
-https://hls.vantagetv.ee/vrock_stream/index.m3u8
+https://hls.lulzy.eu/vrock_1080/index.m3u8
+#EXTINF:-1 tvg-id="VantageXmas.ee@SD" tvg-country="EE" tvg-name="Vantage Xmas" tvg-logo="https://vantagetv.eu/vantage_christmas.png" group-title="Music",Vantage Xmas
+https://hls.lulzy.eu/vxmas_1080/index.m3u8
 #EXTINF:-1 tvg-id="LifeTV.ee" tvg-country="EE" tvg-name="Life TV Estonia" tvg-logo="https://i.imgur.com/JhrTB82.png" group-title="Religious",Life TV Estonia
 https://lifetv.bitflip.ee/live/stream2.m3u8
 #EXTINF:-1 tvg-id="TBNBaltia.ee@SD" tvg-country="EE" tvg-name="TBN Baltia" tvg-logo="https://i.imgur.com/rKBaK56.png" group-title="Religious",TBN Baltia (1080p)
