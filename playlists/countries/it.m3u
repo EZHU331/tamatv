@@ -51,8 +51,8 @@ http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
 #EXTINF:-1 tvg-id="SkySportUno.it@SD" tvg-country="IT" tvg-name="Sky Sport Uno" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sky_Sport_Uno_-_Logo_2020.svg/960px-Sky_Sport_Uno_-_Logo_2020.svg.png" group-title="Sports",Sky Sport Uno (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8
-#EXTINF:-1 tvg-id="Sportitalia.it@SD" tvg-country="IT" tvg-name="Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="Sports",Sportitalia (1080p)
-https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
+#EXTINF:-1 tvg-id="SportitaliaSolocalcio.it@SD" tvg-country="IT" tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="Sports",Sportitalia Solocalcio (1080p)
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperTennis.it@SD" tvg-country="IT" tvg-name="SuperTennis" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/6/6a/SuperTennis_-_Logo_2016.svg/960px-SuperTennis_-_Logo_2016.svg.png" group-title="Sports",SuperTennis (1080p)
 https://live-embed.supertennix.hiway.media/restreamer/supertennix_client/gpu-a-c0-16/restreamer/outgest/aa3673f1-e178-44a9-a947-ef41db73211a/manifest.m3u8
 #EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-country="IT" tvg-name="Zona DAZN" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Sports",Zona DAZN (1080p)
@@ -432,7 +432,7 @@ https://5926fc9c7c5b2.streamlock.net/9040/9040/playlist.m3u8
 http://178.33.224.197:1935/ondaradioweb/ondaradioweb/playlist.m3u8
 #EXTINF:-1 tvg-id="OttoChannel.it" tvg-country="IT" tvg-name="Otto Channel" tvg-logo="https://i.imgur.com/zxdwM4f.png" group-title="General",Otto Channel
 https://ottop-live-meride.akamaized.net/hls/live/2039996/ch1/playlist.m3u8
-#EXTINF:-1 tvg-id="ParadiseTV.it@SD" tvg-country="IT" tvg-name="Paradise TV" tvg-logo="https://i.imgur.com/OKhpyWr.png" group-title="General",Paradise TV
+#EXTINF:-1 tvg-id="ParadiseTV.it" tvg-country="IT" tvg-name="Paradise Tv" tvg-logo="https://i.imgur.com/OKhpyWr.png" group-title="General",Paradise Tv
 https://tsw.streamingwebtv24.it:1936/paradisetv/paradisetv/playlist.m3u8
 #EXTINF:-1 tvg-id="PartenopeTV.it" tvg-country="IT" tvg-name="Partenope Tv" tvg-logo="https://i.imgur.com/6PxkHBR.png" group-title="General",Partenope Tv
 https://diretta.arcapuglia.it:8080/live/partenope/index.m3u8
@@ -512,8 +512,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8
 http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8
 #EXTINF:-1 tvg-id="Rai3.it@HD" tvg-country="IT" tvg-name="Rai 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png" group-title="General",Rai 3 (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8
-#EXTINF:-1 tvg-id="Rai4.it@HD" tvg-country="IT" tvg-name="Rai 4" tvg-logo="https://i.imgur.com/sEY21rg.png" group-title="General",Rai 4 HD (720p)
-http://team-tv.co:81/rai4/index.m3u8
 #EXTINF:-1 tvg-id="Rai4K.it" tvg-country="IT" tvg-name="Rai 4K" tvg-logo="https://i.imgur.com/O1K1fv4.png" group-title="General",Rai 4K Ⓖ (2160p)
 https://raievent10-elem-live.akamaized.net/hls/live/619189/raievent10/raievent10/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai5.it@SD" tvg-country="IT" tvg-name="Rai 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png" group-title="General",Rai 5 (1080p)
@@ -554,7 +552,7 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/rete_4/live.livx/playlist.m
 https://stream.ets-sistemi.it:2020/hls/rete7-live/rete7-live.m3u8
 #EXTINF:-1 tvg-id="Rete8.it@SD" tvg-country="IT" tvg-name="Rete 8" tvg-logo="https://i.imgur.com/jojCxg3.png" group-title="General",Rete 8 (1080p)
 https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
-#EXTINF:-1 tvg-id="Rete55.it@SD" tvg-country="IT" tvg-name="Rete 55" tvg-logo="https://i.imgur.com/UtS9YLc.png" group-title="General",Rete 55
+#EXTINF:-1 tvg-id="Rete55.it" tvg-country="IT" tvg-name="Rete 55" tvg-logo="https://i.imgur.com/UtS9YLc.png" group-title="General",Rete 55
 https://live1.giocabet.tv/stream/6/index.m3u8
 #EXTINF:-1 tvg-id="ReteBiellaTV.it@SD" tvg-country="IT" tvg-name="Rete Biella TV" tvg-logo="https://i.imgur.com/I4OVxIb.png" group-title="General",Rete Biella TV (720p)
 https://sb.top-ix.org/retebiella/streaming/playlist.m3u8
