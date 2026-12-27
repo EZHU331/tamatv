@@ -80,10 +80,6 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RTPAfrica.pt" tvg-country="PT" tvg-name="RTP África" tvg-logo="https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpafrica_2026.png" group-title="General",RTP África
 https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SIC.pt@SD" tvg-country="PT" tvg-name="SIC" tvg-logo="https://i.imgur.com/SPMqiDG.png" group-title="General" http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0" http-referrer="https://sic.pt/",SIC (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
-#EXTVLCOPT:http-referrer=https://sic.pt/
-https://sic.live.impresa.pt/sic.m3u8
 #EXTINF:-1 tvg-id="TVI.pt@SD" tvg-country="PT" tvg-name="TVI" tvg-logo="https://i.imgur.com/H9AZgJq.png" group-title="General",TVI (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 #EXTINF:-1 tvg-id="VPlusTVI.pt@SD" tvg-country="PT" tvg-name="V+ TVI" tvg-logo="https://i.imgur.com/HHHCHCT.png" group-title="General",V+ TVI (720p)
