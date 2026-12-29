@@ -1,6 +1,8 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz"
 #EXTINF:-1 tvg-id="NH.nl@SD" tvg-country="NL" tvg-name="NH" tvg-logo="https://i.imgur.com/SPkK4md.png" group-title="News",NH (1080p)
 https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:-1 tvg-id="SleutelstadTV.nl@SD" tvg-country="NL" tvg-name="Sleutelstad TV" tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="News",Sleutelstad TV (720p)
+https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
 #EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-country="NL" tvg-name="Fast&FunBox" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="Sports",Fast&FunBox
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl@HD" tvg-country="NL" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="Sports",FightBox HD (720p)
@@ -248,8 +250,6 @@ https://live.salto.nl/hls/at5.m3u8
 https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8
 #EXTINF:-1 tvg-id="SirisTV.nl@SD" tvg-country="NL" tvg-name="Siris TV" tvg-logo="https://i.imgur.com/4qKe18X.png" group-title="General",Siris TV (720p)
 https://cdn.streammy.events/siris/playout/playlist.m3u8
-#EXTINF:-1 tvg-id="SleutelstadTV.nl@SD" tvg-country="NL" tvg-name="Sleutelstad TV" tvg-logo="https://i.imgur.com/ljVGMWV.png" group-title="General",Sleutelstad TV (720p)
-https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8
 #EXTINF:-1 tvg-id="SOL2.nl@SD" tvg-country="NL" tvg-name="SOL2" tvg-logo="https://i.imgur.com/VEbhJRA.png" group-title="General",SOL2 (1080p)
 https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8
 #EXTINF:-1 tvg-id="SRCTV.nl@SD" tvg-country="NL" tvg-name="SRC TV" tvg-logo="https://i.imgur.com/VSSbjrM.png" group-title="General",SRC TV (720p)
