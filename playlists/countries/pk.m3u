@@ -5,12 +5,12 @@ https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 #EXTINF:-1 tvg-id="365News.pk@SD" tvg-country="PK" tvg-name="365 News" tvg-logo="https://i.imgur.com/8I6PWof.png" group-title="News",365 News
 https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
-#EXTINF:-1 tvg-id="ARYNews.pk@SD" tvg-country="PK" tvg-name="ARY News" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="News",ARY News
-https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
 #EXTINF:-1 tvg-id="CapitalTV.pk@SD" tvg-country="PK" tvg-name="Capital TV" tvg-logo="https://i.imgur.com/UxAE5O4.png" group-title="News",Capital TV
 https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 #EXTINF:-1 tvg-id="DunyaNews.pk@SD" tvg-country="PK" tvg-name="Dunya News" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="News",Dunya News (720p)
-https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+https://live.msnetworks.net/dunya-news/master.m3u8
+#EXTINF:-1 tvg-id="GeoNews.pk@SD" tvg-country="PK" tvg-name="Geo News" tvg-logo="https://i.imgur.com/Op4EsaB.png" group-title="News",Geo News (720p)
+https://live.msnetworks.net/geo-news/master.m3u8
 #EXTINF:-1 tvg-id="LahoreNews.pk@SD" tvg-country="PK" tvg-name="Lahore News" tvg-logo="https://i.imgur.com/bQfQeEA.jpeg" group-title="News",Lahore News (720p)
 https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
 #EXTINF:-1 tvg-id="MNews.pk@SD" tvg-country="PK" tvg-name="M News" tvg-logo="https://mnews.pk/wp-content/uploads/2025/10/mnews-logo-news.png" group-title="News",M News (1080p)
@@ -19,18 +19,26 @@ https://cdn.rabta.stream/M-News/index.m3u8
 https://vodzong.mjunoon.tv:8087/streamtest/Neo-110/playlist.m3u8
 #EXTINF:-1 tvg-id="NewsOne.pk@SD" tvg-country="PK" tvg-name="News One" tvg-logo="https://i.imgur.com/2N45SPQ.png" group-title="News",News One (720p)
 https://vodzong.mjunoon.tv:8087/streamtest/NEWS1-128/playlist.m3u8
+#EXTINF:-1 tvg-id="PTVNews.pk@SD" tvg-country="PK" tvg-name="PTV News" tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="News",PTV News (720p)
+https://live.msnetworks.net/ptv-news/master.m3u8
 #EXTINF:-1 tvg-id="SuchTV.pk@SD" tvg-country="PK" tvg-name="Such TV" tvg-logo="https://i.imgur.com/yYMh3JJ.png" group-title="News",Such TV (1080p)
 https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-id="ASports.pk@SD" tvg-country="PK" tvg-name="A Sports" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="Sports",A Sports (720p)
+https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-id="MSports.pk@SD" tvg-country="PK" tvg-name="M Sports" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="Sports",M Sports (1080p)
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1 tvg-id="OneGolf.pk@SD" tvg-country="PK" tvg-name="One Golf" tvg-logo="https://i.imgur.com/7JhaEW5.png" group-title="Sports",One Golf (720p)
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
-#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-country="PK" tvg-name="Ten Sports Pakistan" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports",Ten Sports Pakistan
-http://121.91.61.106:8000/play/a04h/index.m3u8
+#EXTINF:-1 tvg-id="PTVSports.pk@SD" tvg-country="PK" tvg-name="PTV Sports" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="Sports",PTV Sports (720p)
+https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-id="TenSportsPakistan.pk@SD" tvg-country="PK" tvg-name="Ten Sports Pakistan" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="Sports",Ten Sports Pakistan (720p)
+https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-id="APlusTV.pk@SD" tvg-country="PK" tvg-name="A-Plus TV" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="Entertainment",A-Plus TV
 https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8
 #EXTINF:-1 tvg-id="AajEntertainment.pk@SD" tvg-country="PK" tvg-name="Aaj Entertainment" tvg-logo="https://i.ibb.co/xt5RBDds/Aaj-Entertainment-HD.png" group-title="Entertainment",Aaj Entertainment (1080p)
 https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 tvg-id="AVTKhyber.pk@SD" tvg-country="PK" tvg-name="AVT Khyber" tvg-logo="https://i.imgur.com/FqkABWT.png" group-title="Entertainment",AVT Khyber (720p)
+https://live.msnetworks.net/avy-khyber/master.m3u8
 #EXTINF:-1 tvg-id="BolEntertainment.pk@HD" tvg-country="PK" tvg-name="Bol Entertainment" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="Entertainment",Bol Entertainment HD (720p)
 https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
 #EXTINF:-1 tvg-id="ExpressEntertainment.pk@SD" tvg-country="PK" tvg-name="Express Entertainment" tvg-logo="https://i.imgur.com/rgHbb8W.png" group-title="Entertainment",Express Entertainment (1080p)
@@ -76,11 +84,15 @@ https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-
 http://124.109.47.101/hls/stream1.m3u8
 #EXTINF:-1 tvg-id="JeremiahTV.pk@SD" tvg-country="PK" tvg-name="Jeremiah TV" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Jeremiah%20TV.jpeg" group-title="General",Jeremiah TV (720p)
 https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
+#EXTINF:-1 tvg-id="Kay2HD.pk@SD" tvg-country="PK" tvg-name="Kay2 HD" tvg-logo="https://i.imgur.com/CRKk0iP.png" group-title="General",Kay2 HD (720p)
+https://live.msnetworks.net/kay-2/master.m3u8
 #EXTINF:-1 tvg-id="PMITV.pk@SD" tvg-country="PK" tvg-name="PMI TV" tvg-logo="https://i.imgur.com/SfyCwXj.png" group-title="General",PMI TV (720p)
 https://cdn.live247stream.com/pmi/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PraiseTV.pk@SD" tvg-country="PK" tvg-name="Praise TV" tvg-logo="https://i.imgur.com/T9fIdLs.png" group-title="General",Praise TV (720p)
 https://livecdn.live247stream.com/praise/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-country="PK" tvg-name="PTV Home" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="General",PTV Home
-http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+#EXTINF:-1 tvg-id="PTVGlobal.pk@SD" tvg-country="PK" tvg-name="PTV Global" tvg-logo="https://i.imgur.com/CWFI3wg.png" group-title="General",PTV Global (720p)
+https://live.msnetworks.net/ptv-global/master.m3u8
+#EXTINF:-1 tvg-id="PTVHome.pk@SD" tvg-country="PK" tvg-name="PTV Home" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="General",PTV Home (720p)
+https://live.msnetworks.net/ptv-home/master.m3u8
 #EXTINF:-1 tvg-id="ShineStarTV.pk@SD" tvg-country="PK" tvg-name="Shine Star TV" tvg-logo="https://i.imgur.com/I3lTIeN.png" group-title="General",Shine Star TV (720p)
 https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlist.m3u8
