@@ -3,6 +3,8 @@
 https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
 #EXTINF:-1 tvg-name="Beijing_Traffic_Radio_TV" group-title="Other",Beijing_Traffic_Radio_TV
 http://123.56.24.28:1935/live/fm1039/96K/tzwj_video.m3u8
+#EXTINF:-1 tvg-id="ChaozhouComprehensiveChannel.cn@SD" tvg-country="CN" tvg-name="Chaozhou Comprehensive Channel" tvg-logo="https://i.imgur.com/S7GlCi4.png" group-title="Other",Chaozhou Comprehensive Channel
+http://27.41.251.17:1080/hls/503/index.m3u8
 #EXTINF:-1 tvg-id="CHCHomeTheater.cn@SD" tvg-country="CN" tvg-name="CHC Home Theater" tvg-logo="https://i.imgur.com/AwBldBE.png" group-title="Other",CHC Home Theater (1080p)
 http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 #EXTINF:-1 tvg-id="DocumentaryHumanitiesChannel.cn@SD" tvg-country="CN" tvg-name="Documentary Humanities Channel" tvg-logo="https://i.imgur.com/CEcNWsE.png" group-title="Other",Documentary Humanities Channel (1080p)
@@ -57,8 +59,6 @@ http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 http://110.153.180.106:55555/out_3/index.m3u8
 #EXTINF:-1 tvg-id="XinjiangTV3.cn@SD" tvg-country="CN" tvg-name="Xinjiang TV 3" tvg-logo="https://i.imgur.com/l8S5qQB.png" group-title="Other",Xinjiang TV 3
 http://110.153.180.106:55555/out_2/index.m3u8
-#EXTINF:-1 tvg-id="XinjiangTV5.cn@SD" tvg-country="CN" tvg-name="Xinjiang TV 5" tvg-logo="https://i.imgur.com/PARupWK.png" group-title="Other",Xinjiang TV 5
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="XinjiangTV8.cn@SD" tvg-country="CN" tvg-name="Xinjiang TV 8" tvg-logo="https://i.imgur.com/JJw1Ndc.png" group-title="Other",Xinjiang TV 8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-id="XizangTVChinese.cn@SD" tvg-country="CN" tvg-name="Xizang TV Chinese" tvg-logo="https://i.imgur.com/V0v3ST5.png" group-title="Other",Xizang TV Chinese
@@ -125,10 +125,6 @@ http://183.207.248.11/PLTV/3/224/3221225951/index.m3u8
 http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8
 #EXTINF:-1 tvg-id="新郑综合" tvg-name="新郑综合" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E9%83%91%E7%BB%BC%E5%90%88.png" group-title="Other",新郑综合 (1080p)
 http://live.dxhmt.cn:9081/tv/10184-1.m3u8
-#EXTINF:-1 tvg-id="欧美大片1" tvg-name="欧美大片1" tvg-logo="https://live.fanmingming.com/tv/%E6%AC%A7%E7%BE%8E%E5%A4%A7%E7%89%871.png" group-title="Other",欧美大片1
-http://epg.112114.xyz/douyu/20415
-#EXTINF:-1 tvg-id="欧美大片2" tvg-name="欧美大片2" tvg-logo="https://live.fanmingming.com/tv/%E6%AC%A7%E7%BE%8E%E5%A4%A7%E7%89%872.png" group-title="Other",欧美大片2
-http://epg.112114.xyz/douyu/2793084
 #EXTINF:-1 tvg-id="滨海都市" tvg-name="滨海都市" tvg-logo="https://live.fanmingming.com/tv/%E6%BB%A8%E6%B5%B7%E9%83%BD%E5%B8%82.png" group-title="Other",滨海都市 (1080p)
 http://60.30.52.41/live/bhtv2/playlist.m3u8
 #EXTINF:-1 tvg-id="石景山电视台" tvg-name="石景山电视台" tvg-logo="https://live.fanmingming.com/tv/%E7%9F%B3%E6%99%AF%E5%B1%B1%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="Other",石景山电视台 (1080p)
