@@ -49,6 +49,8 @@ https://livestream.mediacci.com/ccitv/index.m3u8
 https://s.emisoras.tv:8081/cholutecatv/index.m3u8
 #EXTINF:-1 tvg-id="DiosTeVe.hn@SD" tvg-country="HN" tvg-name="Dios Te Ve" tvg-logo="https://i.imgur.com/7hNwUV2.png" group-title="Religious",Dios Te Ve (720p)
 https://s.emisoras.tv:8081/diostevetv/index.m3u8
+#EXTINF:-1 tvg-id="EbenezerTV.hn@SD" tvg-country="HN" tvg-name="Ebenezer TV" tvg-logo="https://i.imgur.com/IC30j61.png" group-title="Religious",Ebenezer TV (1080p)
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8
 #EXTINF:-1 tvg-id="EmanuelTV.hn@SD" tvg-country="HN" tvg-name="Emanuel TV" tvg-logo="https://i.imgur.com/I9ChVMD.png" group-title="Religious",Emanuel TV (1080p)
 https://live2.teve.pro/live/emanueltv/index.m3u8
 #EXTINF:-1 tvg-id="InmaculadaTV.hn@SD" tvg-country="HN" tvg-name="Inmaculada TV" tvg-logo="https://i.imgur.com/2lisFJV.png" group-title="Religious",Inmaculada TV (720p)
@@ -88,9 +90,6 @@ https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u
 https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
 #EXTINF:-1 tvg-id="LitoralAtlanticoHD.hn@SD" tvg-country="HN" tvg-name="Litoral Atlantico HD" tvg-logo="https://i.imgur.com/UXsgEPX.png" group-title="General",Litoral Atlantico HD (720p)
 https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8
-#EXTINF:-1 tvg-id="MulticableTVLasVegas.hn@SD" tvg-country="HN" tvg-name="Multicable TV Las Vegas" tvg-logo="https://i.imgur.com/QYo1eVF.png" group-title="General" http-referrer="https://multicablemas.com/",Multicable TV Las Vegas (1080p)
-#EXTVLCOPT:http-referrer=https://multicablemas.com/
-https://restreamer.multicable.hn/memfs/2cc95ebc-2da5-4bd0-b74f-5b0ebb1ec287.m3u8
 #EXTINF:-1 tvg-id="MulticableTVMorazan.hn@SD" tvg-country="HN" tvg-name="Multicable TV Morazan" tvg-logo="https://i.imgur.com/QYo1eVF.png" group-title="General" http-referrer="https://multicablemas.com/",Multicable TV Morazan (1080p)
 #EXTVLCOPT:http-referrer=https://multicablemas.com/
 https://restreamer.multicable.hn/memfs/3addf34d-2147-43f4-8cf0-dc021ec4fc09.m3u8
