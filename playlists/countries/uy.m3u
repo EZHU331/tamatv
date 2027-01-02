@@ -1,6 +1,8 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz" x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_UY1.xml.gz"
 #EXTINF:-1 tvg-id="DSportsUruguayPremium.uy@SD" tvg-country="UY" tvg-name="DSports Uruguay Premium" tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Sports",DSports Uruguay Premium (1080p)
 http://186.33.57.100:8000/play/a2o3/index.m3u8
+#EXTINF:-1 tvg-id="VTVPlus.uy@SD" tvg-country="UY" tvg-name="VTV Plus" tvg-logo="https://i.imgur.com/nlHDv90.png" group-title="Sports",VTV Plus (1080p)
+http://186.33.57.100:8000/play/a1st/index.m3u8
 #EXTINF:-1 tvg-id="DesdeElSurTV.uy@SD" tvg-country="UY" tvg-name="Desde El Sur TV" tvg-logo="https://i.imgur.com/y3vNkEU.jpeg" group-title="Entertainment",Desde El Sur TV
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 #EXTINF:-1 tvg-id="UCL.uy@SD" tvg-country="UY" tvg-name="UCL" tvg-logo="https://i.imgur.com/BzQphbw.png" group-title="Culture",UCL (1080p)
@@ -18,3 +20,6 @@ https://tinyurl.com/canal5uy
 #EXTINF:-1 tvg-id="CanalALMA.uy@SD" tvg-country="UY" tvg-name="Canal ALMA" tvg-logo="https://i.imgur.com/rB7iFUF.jpg" group-title="General" http-referrer="https://canalalma.tv",Canal ALMA
 #EXTVLCOPT:http-referrer=https://canalalma.tv
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
+#EXTINF:-1 tvg-id="CanalOncePlus.uy@SD" tvg-country="UY" tvg-name="Canal Once Plus" tvg-logo="https://i.imgur.com/TYiMGUD.png" group-title="General" http-referrer="https://canal11.uy",Canal Once Plus (720p)
+#EXTVLCOPT:http-referrer=https://canal11.uy
+https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
